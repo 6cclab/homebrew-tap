@@ -2,27 +2,27 @@
 class Stackyard < Formula
   desc "Google Cloud, AWS and GitHub Actions on your machine, for development and tests"
   homepage "https://github.com/6cclab/stackyard"
-  version "0.2.0"
+  version "0.2.1"
 
   on_macos do
     on_arm do
-      url "https://github.com/6cclab/stackyard/releases/download/v0.2.0/stackyard_darwin_arm64.tar.gz"
-      sha256 "7ff39a2bbaaaa524828a47be14d43da045dccd7fadab66ddec8ce9ba8bf18b29"
+      url "https://github.com/6cclab/stackyard/releases/download/v0.2.1/stackyard_darwin_arm64.tar.gz"
+      sha256 "4b337d3f79635553baa7b72f34967e9ea0b6e993aa54c50c81996e51b7c7df39"
     end
     on_intel do
-      url "https://github.com/6cclab/stackyard/releases/download/v0.2.0/stackyard_darwin_amd64.tar.gz"
-      sha256 "d9caf69f7aff9ee8521edf4185bd1754e77909e0124df59f0b458269b38cd902"
+      url "https://github.com/6cclab/stackyard/releases/download/v0.2.1/stackyard_darwin_amd64.tar.gz"
+      sha256 "8b4dbdeedd06c8c869c48466f0508d3487a74bdbb729db40572837949942ca22"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/6cclab/stackyard/releases/download/v0.2.0/stackyard_linux_arm64.tar.gz"
-      sha256 "0d90ac0be91ef42dd7167f9f39b000f8278db57b103f2c07e7a87a4e8e312c8e"
+      url "https://github.com/6cclab/stackyard/releases/download/v0.2.1/stackyard_linux_arm64.tar.gz"
+      sha256 "b03c5378caa5159bda06f92db356045d0bebe5100767e88881ed96e528110bcb"
     end
     on_intel do
-      url "https://github.com/6cclab/stackyard/releases/download/v0.2.0/stackyard_linux_amd64.tar.gz"
-      sha256 "572ffb81037f9d666388dd82a09e6fc1d87e993c827d7e45da8d11841a300dff"
+      url "https://github.com/6cclab/stackyard/releases/download/v0.2.1/stackyard_linux_amd64.tar.gz"
+      sha256 "d3b9d7fc1d397240a29ab76fc62f22fabc9251fa3eced57467014ad6add52c27"
     end
   end
 
